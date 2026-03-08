@@ -19,7 +19,7 @@ The application simulates how a maintenance system would work in theory, without
 ## Diagrams
 
 ### Class Diagram
-![Class Diagram](img/ClassDiagram.png)
+![Class Diagram](img/ClassDiagram)
 
 ### State Diagram
 ![Actor Diagram](img/StateDiagram.png)
