@@ -22,7 +22,7 @@ The application simulates how a maintenance system would work in theory, without
 ![Class Diagram](img/ClassDiagram.png)
 
 ### State Diagram
-![Actor Diagram](img/Actor_Diagram.png)
+![Actor Diagram](img/StateDiagram.png)
 
 ## Class Structure
 
